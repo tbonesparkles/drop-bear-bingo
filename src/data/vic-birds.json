@@ -1,0 +1,791 @@
+{
+  "meta": {
+    "source": "curated_fallback",
+    "fetched_at": "2026-03-26T01:06:27.148Z",
+    "region": "Victoria, Australia",
+    "total_count": 60,
+    "note": "Curated fallback used. Re-run script when ALA API is accessible to get live data."
+  },
+  "species": [
+    {
+      "id": 1,
+      "common_name": "Australian Magpie",
+      "scientific_name": "Gymnorhina tibicen",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": "urn:lsid:biodiversity.org.au:afd.taxon:3b234c13-9e1e-4e1b-8b80-75c82c33e33e",
+      "occurrence_count": 350000
+    },
+    {
+      "id": 2,
+      "common_name": "Laughing Kookaburra",
+      "scientific_name": "Dacelo novaeguineae",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": "urn:lsid:biodiversity.org.au:afd.taxon:e5a879de-6b06-4ab7-8a64-d9d9da1b5e80",
+      "occurrence_count": 280000
+    },
+    {
+      "id": 3,
+      "common_name": "Rainbow Lorikeet",
+      "scientific_name": "Trichoglossus moluccanus",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": "urn:lsid:biodiversity.org.au:afd.taxon:e2b29ae3-1ec3-4d20-9cda-a082f4b3adb5",
+      "occurrence_count": 310000
+    },
+    {
+      "id": 4,
+      "common_name": "Australian Raven",
+      "scientific_name": "Corvus coronoides",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 180000
+    },
+    {
+      "id": 5,
+      "common_name": "Sulphur-crested Cockatoo",
+      "scientific_name": "Cacatua galerita",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 210000
+    },
+    {
+      "id": 6,
+      "common_name": "Common Starling",
+      "scientific_name": "Sturnus vulgaris",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 160000
+    },
+    {
+      "id": 7,
+      "common_name": "Superb Fairy-wren",
+      "scientific_name": "Malurus cyaneus",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 270000
+    },
+    {
+      "id": 8,
+      "common_name": "New Holland Honeyeater",
+      "scientific_name": "Phylidonyris novaehollandiae",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 190000
+    },
+    {
+      "id": 9,
+      "common_name": "Crimson Rosella",
+      "scientific_name": "Platycercus elegans",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 220000
+    },
+    {
+      "id": 10,
+      "common_name": "Spotted Pardalote",
+      "scientific_name": "Pardalotus punctatus",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 130000
+    },
+    {
+      "id": 11,
+      "common_name": "Eastern Rosella",
+      "scientific_name": "Platycercus eximius",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 175000
+    },
+    {
+      "id": 12,
+      "common_name": "Welcome Swallow",
+      "scientific_name": "Hirundo neoxena",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 145000
+    },
+    {
+      "id": 13,
+      "common_name": "Australian Wood Duck",
+      "scientific_name": "Chenonetta jubata",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 40000
+    },
+    {
+      "id": 14,
+      "common_name": "Grey Fantail",
+      "scientific_name": "Rhipidura albiscapa",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 38000
+    },
+    {
+      "id": 15,
+      "common_name": "Tawny Frogmouth",
+      "scientific_name": "Podargus strigoides",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 28000
+    },
+    {
+      "id": 16,
+      "common_name": "White-faced Heron",
+      "scientific_name": "Egretta novaehollandiae",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 35000
+    },
+    {
+      "id": 17,
+      "common_name": "Galah",
+      "scientific_name": "Eolophus roseicapilla",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 48000
+    },
+    {
+      "id": 18,
+      "common_name": "Sacred Kingfisher",
+      "scientific_name": "Todiramphus sanctus",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 22000
+    },
+    {
+      "id": 19,
+      "common_name": "Wedge-tailed Eagle",
+      "scientific_name": "Aquila audax",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 32000
+    },
+    {
+      "id": 20,
+      "common_name": "Australian King-Parrot",
+      "scientific_name": "Alisterus scapularis",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 26000
+    },
+    {
+      "id": 21,
+      "common_name": "Nankeen Kestrel",
+      "scientific_name": "Falco cenchroides",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 18000
+    },
+    {
+      "id": 22,
+      "common_name": "Eastern Yellow Robin",
+      "scientific_name": "Eopsaltria australis",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 24000
+    },
+    {
+      "id": 23,
+      "common_name": "Olive-backed Oriole",
+      "scientific_name": "Oriolus sagittatus",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 15000
+    },
+    {
+      "id": 24,
+      "common_name": "Peregrine Falcon",
+      "scientific_name": "Falco peregrinus",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 12000
+    },
+    {
+      "id": 25,
+      "common_name": "Gang-gang Cockatoo",
+      "scientific_name": "Callocephalon fimbriatum",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 8500
+    },
+    {
+      "id": 26,
+      "common_name": "Powerful Owl",
+      "scientific_name": "Ninox strenua",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 4200
+    },
+    {
+      "id": 27,
+      "common_name": "Helmeted Honeyeater",
+      "scientific_name": "Lichenostomus melanops cassidix",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 2100
+    },
+    {
+      "id": 28,
+      "common_name": "Swift Parrot",
+      "scientific_name": "Lathamus discolor",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 3800
+    },
+    {
+      "id": 29,
+      "common_name": "Barking Owl",
+      "scientific_name": "Ninox connivens",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 5600
+    },
+    {
+      "id": 30,
+      "common_name": "Southern Boobook",
+      "scientific_name": "Ninox boobook",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 7200
+    },
+    {
+      "id": 31,
+      "common_name": "Brolga",
+      "scientific_name": "Antigone rubicunda",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 3400
+    },
+    {
+      "id": 32,
+      "common_name": "Painted Honeyeater",
+      "scientific_name": "Grantiella picta",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 1800
+    },
+    {
+      "id": 33,
+      "common_name": "Turquoise Parrot",
+      "scientific_name": "Neophema pulchella",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 4100
+    },
+    {
+      "id": 34,
+      "common_name": "Flame Robin",
+      "scientific_name": "Petroica phoenicea",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 9200
+    },
+    {
+      "id": 35,
+      "common_name": "Regent Honeyeater",
+      "scientific_name": "Anthochaera phrygia",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 650
+    },
+    {
+      "id": 36,
+      "common_name": "Superb Lyrebird",
+      "scientific_name": "Menura novaehollandiae",
+      "category": "birds",
+      "rarity_tier": "woop_woop",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 6800
+    },
+    {
+      "id": 37,
+      "common_name": "Plains-wanderer",
+      "scientific_name": "Pedionomus torquatus",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 340
+    },
+    {
+      "id": 38,
+      "common_name": "Australasian Bittern",
+      "scientific_name": "Botaurus poiciloptilus",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 520
+    },
+    {
+      "id": 39,
+      "common_name": "Lewin's Rail",
+      "scientific_name": "Lewinia pectoralis",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 420
+    },
+    {
+      "id": 40,
+      "common_name": "Bush Stone-curlew",
+      "scientific_name": "Burhinus grallarius",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 780
+    },
+    {
+      "id": 41,
+      "common_name": "Square-tailed Kite",
+      "scientific_name": "Lophoictinia isura",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 290
+    },
+    {
+      "id": 42,
+      "common_name": "Malleefowl",
+      "scientific_name": "Leipoa ocellata",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 610
+    },
+    {
+      "id": 43,
+      "common_name": "Spotted Quail-thrush",
+      "scientific_name": "Cinclosoma punctatum",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 470
+    },
+    {
+      "id": 44,
+      "common_name": "Little Eagle",
+      "scientific_name": "Hieraaetus morphnoides",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 850
+    },
+    {
+      "id": 45,
+      "common_name": "Red-tailed Black-Cockatoo",
+      "scientific_name": "Calyptorhynchus banksii",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 380
+    },
+    {
+      "id": 46,
+      "common_name": "Freckled Duck",
+      "scientific_name": "Stictonetta naevosa",
+      "category": "birds",
+      "rarity_tier": "sparrows_fart",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 920
+    },
+    {
+      "id": 47,
+      "common_name": "Night Parrot",
+      "scientific_name": "Pezoporus occidentalis",
+      "category": "birds",
+      "rarity_tier": "drop_bear",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 8
+    },
+    {
+      "id": 48,
+      "common_name": "Orange-bellied Parrot",
+      "scientific_name": "Neophema chrysogaster",
+      "category": "birds",
+      "rarity_tier": "drop_bear",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 45
+    },
+    {
+      "id": 49,
+      "common_name": "Eastern Bristlebird",
+      "scientific_name": "Dasyornis brachypterus",
+      "category": "birds",
+      "rarity_tier": "drop_bear",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 62
+    },
+    {
+      "id": 50,
+      "common_name": "Glossy Black-Cockatoo",
+      "scientific_name": "Calyptorhynchus lathami",
+      "category": "birds",
+      "rarity_tier": "drop_bear",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 78
+    },
+    {
+      "id": 51,
+      "common_name": "Spotted Harrier",
+      "scientific_name": "Circus assimilis",
+      "category": "birds",
+      "rarity_tier": "drop_bear",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 55
+    },
+    {
+      "id": 52,
+      "common_name": "Pied Currawong",
+      "scientific_name": "Strepera graculina",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 42000
+    },
+    {
+      "id": 53,
+      "common_name": "Fan-tailed Cuckoo",
+      "scientific_name": "Cacomantis flabelliformis",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 19000
+    },
+    {
+      "id": 54,
+      "common_name": "Brown Thornbill",
+      "scientific_name": "Acanthiza pusilla",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 95000
+    },
+    {
+      "id": 55,
+      "common_name": "Yellow-tailed Black-Cockatoo",
+      "scientific_name": "Zanda funerea",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 16000
+    },
+    {
+      "id": 56,
+      "common_name": "White-throated Treecreeper",
+      "scientific_name": "Cormobates leucophaea",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 21000
+    },
+    {
+      "id": 57,
+      "common_name": "Striated Pardalote",
+      "scientific_name": "Pardalotus striatus",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 88000
+    },
+    {
+      "id": 58,
+      "common_name": "Straw-necked Ibis",
+      "scientific_name": "Threskiornis spinicollis",
+      "category": "birds",
+      "rarity_tier": "squiz_worthy",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 33000
+    },
+    {
+      "id": 59,
+      "common_name": "Masked Lapwing",
+      "scientific_name": "Vanellus miles",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 120000
+    },
+    {
+      "id": 60,
+      "common_name": "Pacific Black Duck",
+      "scientific_name": "Anas superciliosa",
+      "category": "birds",
+      "rarity_tier": "backyard",
+      "region_ids": [
+        1
+      ],
+      "image_path": null,
+      "ala_taxon_id": null,
+      "occurrence_count": 99000
+    }
+  ]
+}
